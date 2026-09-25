@@ -2,7 +2,7 @@
 
 Personal portfolio website built with Vue 3 and Vite — showcasing projects, skills, and experience as a Full-Stack Web Developer.
 
-**Live:** [ridwanpanca.dev](https://ridwanpanca.dev) <!-- ganti dengan URL deploy kamu -->
+**Live:** [myportoflio](https://myportofolio-bktqc2l5h-rpanca15s-projects.vercel.app/)
 
 ---
 
